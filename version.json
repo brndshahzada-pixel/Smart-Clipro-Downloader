@@ -1,7 +1,7 @@
 {
-    "version": "1.4.7",
-    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.4.7/Clipro-v1.4.7.zip",
-    "sha256": "18a8f48a26f10353c6a1b49a1d0fa463dc777da903f264fecb0053855a58669d",
-    "size": 191760697,
-    "changelog": "• New: 1 Year Free License Giveaway - unlicensed users can claim a free 365-day Clipro license right inside the app (Full Name required, e-mail optional)\n• The free license is issued and digitally signed by the Clipro license server and activated on this PC automatically\n• Giveaway popup in Light and Dark theme, highlighting Filter-Wise Scraping, AI Captions, Scraping + Downloads and 5 platforms\n• Existing paid licenses, license security and code protection are unchanged"
+    "version": "1.4.8",
+    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.4.8/Clipro-v1.4.8.zip",
+    "sha256": "210094bd301019058a07b3fe859bd5bf142ea5900c45554d5368a951d04d4246",
+    "size": 191901266,
+    "changelog": "• Much smoother app with very large lists: no more UI freezes while thousands of downloads update, restore, cancel or are added at once\n• AI Captions recover by themselves when the Gemini tab crashes (Out of Memory / Aw, Snap) or hangs: the tab reloads in seconds and the same video is retried, no more getting stuck at 55%\n• Caption Length and Hashtag limit settings are now respected by original and AI captions\n• Download History: compact tab, Completed | AI status, search clear button and right-click Retry Download for failed items\n• Existing licenses, settings, downloads and code protection are unchanged"
 }
