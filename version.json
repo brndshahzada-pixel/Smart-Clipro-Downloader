@@ -1,7 +1,7 @@
 {
-    "version": "1.4.8",
-    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.4.8/Clipro-v1.4.8.zip",
-    "sha256": "210094bd301019058a07b3fe859bd5bf142ea5900c45554d5368a951d04d4246",
-    "size": 191901266,
-    "changelog": "• Much smoother app with very large lists: no more UI freezes while thousands of downloads update, restore, cancel or are added at once\n• AI Captions recover by themselves when the Gemini tab crashes (Out of Memory / Aw, Snap) or hangs: the tab reloads in seconds and the same video is retried, no more getting stuck at 55%\n• Caption Length and Hashtag limit settings are now respected by original and AI captions\n• Download History: compact tab, Completed | AI status, search clear button and right-click Retry Download for failed items\n• Existing licenses, settings, downloads and code protection are unchanged"
+    "version": "1.4.9",
+    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.4.9/Clipro-v1.4.9.zip",
+    "sha256": "9421a14417f3960b8e7f5e33d2cf9b9ab333f38f83b3aafd752efede8739da27",
+    "size": 191956976,
+    "changelog": "• Smart Bulk Retry: right-click \"Retry Download + AI Caption\" and \"Regenerate AI Caption\" now work on the ticked rows only, in Activities and Download History\n• Filter-Wise Scraping: Min Views, Min Likes and the new Max Videos limit in one bar (∞ = no limit, 1K / 1.5M style counts)\n• Download History: right-click Select / Unselect and Retry Download for failed items\n• Activities: right-click Clear Row and a cleaner Queue Downloading header\n• AI Captions keep recovering by themselves when the Gemini tab crashes or hangs\n• Existing licenses, settings, downloads and code protection are unchanged"
 }
