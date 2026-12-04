@@ -1,7 +1,7 @@
 {
-    "version": "1.4.9",
-    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.4.9/Clipro-v1.4.9.zip",
-    "sha256": "9421a14417f3960b8e7f5e33d2cf9b9ab333f38f83b3aafd752efede8739da27",
-    "size": 191956976,
-    "changelog": "• Smart Bulk Retry: right-click \"Retry Download + AI Caption\" and \"Regenerate AI Caption\" now work on the ticked rows only, in Activities and Download History\n• Filter-Wise Scraping: Min Views, Min Likes and the new Max Videos limit in one bar (∞ = no limit, 1K / 1.5M style counts)\n• Download History: right-click Select / Unselect and Retry Download for failed items\n• Activities: right-click Clear Row and a cleaner Queue Downloading header\n• AI Captions keep recovering by themselves when the Gemini tab crashes or hangs\n• Existing licenses, settings, downloads and code protection are unchanged"
+    "version": "1.5.0",
+    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.5.0/Clipro-v1.5.0.zip",
+    "sha256": "d27ba3d375c3ed9930cf8fed5e453ff4ffc76e54fde8757e3c7c93810f680c2a",
+    "size": 191990412,
+    "changelog": "• Lifetime License fix: the license is verified once when Clipro starts, so long scraping and download batches never hit \"License validation failed\" again\n• A busy or offline license server now shows \"Retry License\" instead of Unlicensed, and the Giveaway offer never appears for licensed users\n• URL Queue: right-click actions work on the ticked rows only, plus a new Copy URLs option\n• Settings: type 95k or 1.5m directly in Min Views, Min Likes and Max Videos\n• Cleaner status bar, queue icons and folder options; Download History no longer keeps a Skipped copy next to a Completed video\n• Existing licenses, settings, downloads and code protection are unchanged"
 }
