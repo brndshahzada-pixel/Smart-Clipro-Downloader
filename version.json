@@ -1,7 +1,7 @@
 {
-    "version": "1.5.0",
-    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.5.0/Clipro-v1.5.0.zip",
-    "sha256": "d27ba3d375c3ed9930cf8fed5e453ff4ffc76e54fde8757e3c7c93810f680c2a",
-    "size": 191990412,
-    "changelog": "• Lifetime License fix: the license is verified once when Clipro starts, so long scraping and download batches never hit \"License validation failed\" again\n• A busy or offline license server now shows \"Retry License\" instead of Unlicensed, and the Giveaway offer never appears for licensed users\n• URL Queue: right-click actions work on the ticked rows only, plus a new Copy URLs option\n• Settings: type 95k or 1.5m directly in Min Views, Min Likes and Max Videos\n• Cleaner status bar, queue icons and folder options; Download History no longer keeps a Skipped copy next to a Completed video\n• Existing licenses, settings, downloads and code protection are unchanged"
+    "version": "1.5.1",
+    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.5.1/Clipro-v1.5.1.zip",
+    "sha256": "cca503b579c9c1a3014c0200e00c469699452f32ee371bd58b6102a7b9c351c8",
+    "size": 197519243,
+    "changelog": "• Smart Robot Assistant in the Activities table: shows live status, explains every error in one card and offers the fix (Update Cookies, Retry, View Logs)\n• Cookie Pool: scraping and downloading use your saved account cookies and switch to the next account automatically when one is blocked or logged out\n• Smart Scraping Resume: an internet drop, crash or Cancel continues scraping where it stopped instead of starting from zero\n• Lower idle CPU: Clipro uses about 60% less CPU while it sits idle\n• More reliable Single and Bulk downloads; Instagram Per Profile saves into the requested profile folder\n• Activities: checkbox-only row actions and a multi-status filter; short counts like 1.6K and 12.5K in the status bar\n• Fixes: no tiny window at startup, Already Downloaded popup x / Esc now cancels, History retry cancel starts no AI caption\n• Existing licenses, cookies, settings and download history are unchanged"
 }
