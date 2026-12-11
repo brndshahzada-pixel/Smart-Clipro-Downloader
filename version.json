@@ -1,7 +1,7 @@
 {
-    "version": "1.5.1",
-    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.5.1/Clipro-v1.5.1.zip",
-    "sha256": "cca503b579c9c1a3014c0200e00c469699452f32ee371bd58b6102a7b9c351c8",
-    "size": 197519243,
-    "changelog": "• Smart Robot Assistant in the Activities table: shows live status, explains every error in one card and offers the fix (Update Cookies, Retry, View Logs)\n• Cookie Pool: scraping and downloading use your saved account cookies and switch to the next account automatically when one is blocked or logged out\n• Smart Scraping Resume: an internet drop, crash or Cancel continues scraping where it stopped instead of starting from zero\n• Lower idle CPU: Clipro uses about 60% less CPU while it sits idle\n• More reliable Single and Bulk downloads; Instagram Per Profile saves into the requested profile folder\n• Activities: checkbox-only row actions and a multi-status filter; short counts like 1.6K and 12.5K in the status bar\n• Fixes: no tiny window at startup, Already Downloaded popup x / Esc now cancels, History retry cancel starts no AI caption\n• Existing licenses, cookies, settings and download history are unchanged"
+    "version": "1.5.2",
+    "download_url": "https://github.com/brndshahzada-pixel/Smart-Clipro-Downloader/releases/download/v1.5.2/Clipro-v1.5.2.zip",
+    "sha256": "24466b781d1b069e8ff983d6d1df11b8776225966f53bbdc5f5e5126a64ece05",
+    "size": 197545662,
+    "changelog": "• Cookie Management: new + Add Account form, person icons and a ⋯ menu on every account; \"Alive\" is shown only after a real check of the current cookies\n• Cookie editor: Verify / Check works as soon as you paste (Ctrl+V or the Paste button), and the same account can no longer be added twice\n• Activities and Download History: right-click Play, Open Folder and Open in Browser now act on the row you clicked, no tick needed\n• Rows whose downloaded file was moved or deleted grey out Play, Open Folder and the other file actions\n• Existing licenses, cookies, settings and download history are unchanged"
 }
